@@ -1,0 +1,5 @@
+set,pairs,E,above_5,largest_abs_error,pairs_covered,above_5_covered,pairs_not_covered,above_5_not_covered
+Kokam,133,1.4561,0,4.3182,90,0,43,0
+30T,28,2.3225,2,5.6326,19,1,9,1
+A123,14,16.3457,6,40.6481,8,0,6,6
+second 30T,9,7.9747,4,14.3865,3,0,6,4

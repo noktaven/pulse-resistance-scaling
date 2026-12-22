@@ -1,0 +1,21 @@
+birim,bant,n_ara_deger,n
+BCNP,u < 0.2,2,2
+BCNP,sig,5,5
+BCNP,orta,1,1
+BCNP,derin,3,3
+BCNP1s,u < 0.2,2,2
+BCNP1s,sig,3,3
+BCNP1s,orta,1,1
+BCNP1s,derin,3,4
+BCR,u < 0.2,5,5
+BCR,sig,7,7
+BCR,orta,3,3
+BCR,derin,3,3
+BOOST,u < 0.2,2,2
+BOOST,sig,5,5
+BOOST,orta,1,1
+BOOST,derin,3,4
+CC,u < 0.2,6,6
+CC,sig,8,8
+CC,orta,2,2
+CC,derin,6,7
